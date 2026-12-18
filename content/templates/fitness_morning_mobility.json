@@ -1,0 +1,144 @@
+{
+  "id": "fitness-morning-mobility-v1",
+  "title": "2-Week Morning Mobility Routine",
+  "category": "fitness",
+  "description": "A short 10 to 15 minute morning mobility routine to shake off sleep stiffness and warm up stiff joints before sitting at a laptop all day.",
+  "targetAudience": "College students and beginners who wake up feeling stiff or sit at a desk for hours",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general daily mobility routine, not medical advice. Keep stretches comfortable, stop right away if you feel any sharp joint or back pain, and talk to a doctor if you have an existing injury.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "7 Mornings of Joint Warmups",
+      "rewardBadge": "Morning Mover"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Full 2-Week Mobility Habit",
+      "rewardBadge": "Loose & Ready"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Quick Morning Joint Wake-Up",
+      "tasks": [
+        {
+          "taskId": "mob-p1-t1",
+          "title": "Neck Tilts & Shoulder Rolls",
+          "description": "Sit or stand tall, slowly tilt your head left and right for 20 seconds per side, then roll both shoulders backward 10 times to loosen up after sleep.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "07:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "mob-p1-t2",
+          "title": "Cat-Cow & Standing Side Bends",
+          "description": "Do 8 slow cat-cow reps on the floor or with hands on a desk, followed by 5 gentle side bends per arm to wake up your upper and lower back.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "07:35",
+          "equipmentNeeded": [
+            "Mat"
+          ]
+        },
+        {
+          "taskId": "mob-p1-t3",
+          "title": "Hip Circles & Ankle Rotations",
+          "description": "Hold onto a wall or chair, draw 10 slow circles with each ankle, and finish with 8 easy standing hip circles both ways before breakfast.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "07:45",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Longer Flow & Desk Breaks",
+      "tasks": [
+        {
+          "taskId": "mob-p2-t1",
+          "title": "World's Greatest Stretch (Modified)",
+          "description": "Step into an easy lunge with your back knee down on a mat, place one hand on the floor, and gently twist toward your front leg for 4 reps per side.",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "07:30",
+          "equipmentNeeded": [
+            "Mat"
+          ]
+        },
+        {
+          "taskId": "mob-p2-t2",
+          "title": "Hamstring & Calf Doorway Stretch",
+          "description": "Prop one heel slightly forward to stretch the back of your leg for 30 seconds each side, then press your palms on a wall to stretch your calves.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "07:45",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "mob-p2-t3",
+          "title": "10-Minute Morning Light Walk",
+          "description": "Go for a relaxed 10-minute walk outside or around the hostel corridor after stretching so your hips and knees stay loose before classes or coding.",
+          "durationMinutes": 10,
+          "frequency": "specific_days",
+          "dayOfWeek": [
+            "Mon",
+            "Wed",
+            "Fri",
+            "Sun"
+          ],
+          "recommendedTime": "08:00",
+          "equipmentNeeded": []
+        }
+      ]
+    }
+  ]
+}
