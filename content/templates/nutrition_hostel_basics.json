@@ -1,0 +1,95 @@
+{
+  "id": "nutrition-hostel-basics-v1",
+  "title": "2-Week Hostel Nutrition Reset",
+  "category": "nutrition",
+  "description": "A simple 2-week routine to build consistent meal timing, better hydration, and balanced mess plates without needing a kitchen.",
+  "targetAudience": "College students and beginners living in hostels or PGs relying on mess food.",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general wellness and habit-building plan, not medical or dietary advice. If you have food allergies, deficiencies, eating disorders, or any medical condition, consult a qualified doctor or dietitian.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Consistent Hydration & Meal Timing",
+      "rewardBadge": "Smart Eater Starter"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Balanced Mess Plate Habit",
+      "rewardBadge": "Hostel Nutrition Pro"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Hydration & Regular Meals",
+      "tasks": [
+        {
+          "taskId": "nutrition-p1-t1",
+          "title": "Morning Water Anchor",
+          "description": "Drink 1 to 2 glasses of water within 20 minutes of waking up before heading to class.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "08:00",
+          "equipmentNeeded": ["Water Bottle"]
+        },
+        {
+          "taskId": "nutrition-p1-t2",
+          "title": "Never Skip Breakfast Completely",
+          "description": "Have at least a simple breakfast like mess poha, idli, paratha, milk, or a banana within 2 hours of waking.",
+          "durationMinutes": 15,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "09:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "nutrition-p1-t3",
+          "title": "Smart Evening Snack Swap",
+          "description": "Replace fried chips or instant noodles with roasted chana, peanuts, makhana, or seasonal fruit.",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "17:30",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Balanced Plates & Late-Night Reset",
+      "tasks": [
+        {
+          "taskId": "nutrition-p2-t1",
+          "title": "Add Protein to Lunch & Dinner",
+          "description": "Include dal, rajma, chole, paneer, curd, or sprouts on your mess plate during major meals.",
+          "durationMinutes": 20,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "13:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "nutrition-p2-t2",
+          "title": "Add Fresh Salad or Sabzi",
+          "description": "Include a serving of cucumber, carrot, salad, or cooked vegetables for daily fiber and micronutrients.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+          "recommendedTime": "20:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "nutrition-p2-t3",
+          "title": "10-Minute Post-Dinner Walk",
+          "description": "Take a light walk around campus after dinner and skip heavy late-night delivery orders.",
+          "durationMinutes": 10,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri", "Sat", "Sun"],
+          "recommendedTime": "21:00",
+          "equipmentNeeded": []
+        }
+      ]
+    }
+  ]
+}
